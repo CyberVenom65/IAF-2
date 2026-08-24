@@ -20,7 +20,7 @@ const ART_LOCATIONS = [
     history:
       "Its rediscovery in the 19th century transformed modern understanding of Indian painting traditions, proving the depth of pre-modern mural practice.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ajanta_%2852%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Cave_26%2C_Ajanta.jpg/1280px-Cave_26%2C_Ajanta.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -44,7 +44,7 @@ const ART_LOCATIONS = [
     history:
       "Ellora marks a peak in engineering-led religious art, where carving from top-down created integrated architecture-sculpture ensembles.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/0/03/Kailasa_temple_overview%2C_Ellora.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple%2C_Ellora_01.jpg/1280px-Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple%2C_Ellora_01.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -68,7 +68,7 @@ const ART_LOCATIONS = [
     history:
       "Miniatures from Jaipur circulated through royal gift exchange, extending stylistic influence into other Rajput courts.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jaipur_City_Palace_view.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jaipur_03-2016_20_City_Palace_complex.jpg/1280px-Jaipur_03-2016_20_City_Palace_complex.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -92,7 +92,7 @@ const ART_LOCATIONS = [
     history:
       "This south Indian node is key to understanding bhakti aesthetics expressed through movement, ornament, and ritual use.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/4/4e/Brihadisvara_Temple%2C_Tanjavur%2C_India.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -116,7 +116,7 @@ const ART_LOCATIONS = [
     history:
       "After the 1565 defeat at Talikota, many artists dispersed, carrying Vijayanagara idioms into Nayaka and Deccan contexts.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/f/f8/Stone_Chariot_Hampi.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bb/Stone_Chariot_at_Hampi%2C_Karnataka.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -140,7 +140,7 @@ const ART_LOCATIONS = [
     history:
       "As a colonial capital and print center, Kolkata became foundational to debates on tradition, modernity, and nation in art.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/e/e7/Indian_Museum%2C_Kolkata.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Dancing_Bhairava_in_the_Indian_Museum%2C_Kolkata_02.jpg/1280px-Dancing_Bhairava_in_the_Indian_Museum%2C_Kolkata_02.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -164,7 +164,7 @@ const ART_LOCATIONS = [
     history:
       "Rabindranath Tagore's educational vision turned Santiniketan into a major modern art laboratory beyond colonial metropolitan centers.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/1/13/Visva_Bharati_University%2C_Santiniketan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Santali_Wikipedia_Workshop_at_Visva-Bharati_University%2C_Santiniketan.jpg/1280px-Santali_Wikipedia_Workshop_at_Visva-Bharati_University%2C_Santiniketan.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -188,7 +188,7 @@ const ART_LOCATIONS = [
     history:
       "The Progressive Artists' Group challenged colonial academism and revivalist orthodoxies, resetting the terms of modern Indian art.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/d/de/Gateway_of_India%2C_Mumbai.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg/1280px-Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -212,7 +212,7 @@ const ART_LOCATIONS = [
     history:
       "Baroda helped decentralize art discourse from older metros and nurtured generations of artists and curators.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/c/ce/Laxmi_Vilas_Palace%2C_Vadodara.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Laxmi_Vilas_Palace_-_Vadodara.jpg/1280px-Laxmi_Vilas_Palace_-_Vadodara.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -236,7 +236,7 @@ const ART_LOCATIONS = [
     history:
       "This location highlights continuity and adaptation in artisanal lineages within contemporary cultural tourism.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/5/5a/Pattachitra_painting.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pattachitra_artist_at_work_in_Odisha%2C_India.jpg/1280px-Pattachitra_artist_at_work_in_Odisha%2C_India.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -260,7 +260,7 @@ const ART_LOCATIONS = [
     history:
       "The biennale expanded India's contemporary art geography beyond Delhi and Mumbai-centric institutional ecosystems.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fort_Kochi_view.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Fort_Kochi_-_Fisher_-_1.jpg/1280px-Fort_Kochi_-_Fisher_-_1.jpg",
     imageCredit: "Wikimedia Commons"
   },
   {
@@ -284,7 +284,7 @@ const ART_LOCATIONS = [
     history:
       "Kashmiri arts demonstrate transregional exchange routes linking Central Asia, Iran, and the Himalayan cultural sphere.",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/8/84/Dal_Lake%2C_Srinagar.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Dal_lake_by_Ahanger_HOBO.jpg/1280px-Dal_lake_by_Ahanger_HOBO.jpg",
     imageCredit: "Wikimedia Commons"
   }
 ];
