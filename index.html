@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rasa / An atlas of Indian art</title>
+    <meta name="description" content="A field guide to places, practices, and lineages in Indian art history." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="#top" aria-label="Rasa home"><span class="brand-mark">R</span><span>Rasa<span class="brand-dot">.</span></span></a>
+        <p class="side-label">A visual field guide</p>
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="nav-link active" href="#atlas"><span>01</span>Map</a>
+          <a class="nav-link" href="#chronology"><span>02</span>Timeline</a>
+          <a class="nav-link" href="#notes"><span>03</span>About</a>
+        </nav>
+        <div class="sidebar-foot">
+          <span class="pulse"></span>
+          <p>12 places<br /><strong>2,500 years</strong></p>
+          <span class="edition">Edition 01<br />2026</span>
+        </div>
+      </aside>
+
+      <main id="top">
+        <header class="topbar">
+          <span class="eyebrow">Indian art / place / practice</span>
+          <button class="about-button" type="button" id="aboutButton">About this atlas <span aria-hidden="true">↗</span></button>
+        </header>
+
+        <section class="intro" id="atlas">
+          <div>
+            <p class="section-number">01 / FIELD ATLAS</p>
+            <h1>Where art<br /><em>takes root.</em></h1>
+          </div>
+          <div class="intro-copy">
+            <p>Explore the studios, shrines, schools, and cities that have shaped Indian art across time. Select a marker to open its story.</p>
+            <a class="scroll-cue" href="#explore"><span>Scroll to explore</span><span class="arrow">↓</span></a>
+          </div>
+        </section>
+
+        <section class="explorer" id="explore" aria-label="Explore the atlas">
+          <div class="explorer-head">
+            <div>
+              <p class="section-number">LIVE INDEX</p>
+              <h2>Art across India</h2>
+            </div>
+            <div class="explorer-tools">
+              <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search places, artists, movements" /></label>
+              <label class="select-box"><span class="sr-only">Filter by period</span><select id="periodFilter"><option value="all">All periods</option></select></label>
+            </div>
+          </div>
+          <div class="atlas-board" id="map" role="application" aria-label="Interactive map of Indian art history locations"></div>
+          <div class="index-footer"><span id="stats">Showing 12 places</span><span>Click a point to open its field note <b>→</b></span></div>
+        </section>
+
+        <section class="chronology" id="chronology">
+          <div class="chronology-heading"><p class="section-number">02 / A LOOSE TIMELINE</p><h2>From stone to signal</h2></div>
+          <div class="timeline" id="timeline"></div>
+        </section>
+
+        <section class="note-section" id="notes">
+          <div class="note-quote">“Art is not a thing;<br /><em>it is a way.</em>”</div>
+          <div class="note-text"><p class="section-number">03 / MARGIN NOTE</p><p>This atlas follows art through its habitats: the cave, the court, the workshop, the campus, and the street. The places are as important as the names.</p><p class="source-note">Sources: site records, institutional archives, and Wikimedia Commons image collection.</p></div>
+        </section>
+
+        <footer><span>Rasa / field guide to Indian art history</span><span>Made for looking closely.</span></footer>
+      </main>
+    </div>
+
+    <dialog id="aboutDialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><p class="section-number">ABOUT RASA</p><h2>A map with room for memory.</h2><p>Rasa is an independent visual index of Indian art history. It is built around the places where traditions were made, taught, exchanged, and kept alive.</p><p class="source-note">This is an exploratory, non-exhaustive atlas. Coordinates are approximate; stories are invitations to look further.</p></dialog>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
